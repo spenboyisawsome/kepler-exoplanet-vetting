@@ -1,0 +1,7 @@
+Issue,Action,Reason,Records/columns affected
+Unsettled labels,Held CANDIDATE rows out of training; scored them at the end,Their true label is unknown,1977 rows
+Label leakage,"Dropped koi_score, koi_pdisposition and the 4 koi_fpflag columns from the model",They come from the vetting process that set the labels,6 columns
+Missing values,Median imputation inside the pipeline (fit on training folds only),Limited missingness; dropping rows would lose data,"3.8% of rows for most columns, 11.9% for number of transits"
+Depth = 0 ppm,Treated as missing (log of 0 is undefined),A transit must dim the star,1 rows
+Very large radii,Kept,Valid catalogue values and an important sign of false positives,1644 rows
+Duplicates,"None found, nothing removed",-,0 rows

@@ -1,0 +1,117 @@
+{
+  "n_labeled": 7587,
+  "n_planets": 2748,
+  "n_false_pos": 4839,
+  "n_candidates": 1977,
+  "n_train": 6066,
+  "n_test": 1521,
+  "best_model": "Gradient Boosting",
+  "selected_by": "cross-validation F1",
+  "test_metrics_best": {
+    "train_accuracy": 1.0,
+    "train_f1": 1.0,
+    "accuracy": 0.92,
+    "precision": 0.881,
+    "recall": 0.903,
+    "f1": 0.892,
+    "roc_auc": 0.972
+  },
+  "cv_metrics_best": {
+    "cv_accuracy": 0.933,
+    "cv_accuracy_sd": 0.008,
+    "cv_f1": 0.908,
+    "cv_roc_auc": 0.979
+  },
+  "threshold_table": [
+    {
+      "threshold": 0.3,
+      "precision": 0.876,
+      "recall": 0.943,
+      "f1": 0.908,
+      "missed planets (FN)": 124,
+      "false alarms (FP)": 293
+    },
+    {
+      "threshold": 0.4,
+      "precision": 0.886,
+      "recall": 0.93,
+      "f1": 0.908,
+      "missed planets (FN)": 153,
+      "false alarms (FP)": 261
+    },
+    {
+      "threshold": 0.5,
+      "precision": 0.9,
+      "recall": 0.915,
+      "f1": 0.908,
+      "missed planets (FN)": 185,
+      "false alarms (FP)": 223
+    },
+    {
+      "threshold": 0.6,
+      "precision": 0.908,
+      "recall": 0.899,
+      "f1": 0.903,
+      "missed planets (FN)": 222,
+      "false alarms (FP)": 199
+    },
+    {
+      "threshold": 0.7,
+      "precision": 0.921,
+      "recall": 0.876,
+      "f1": 0.898,
+      "missed planets (FN)": 271,
+      "false alarms (FP)": 164
+    }
+  ],
+  "inspection_checks": {
+    "Exact duplicate rows": 0,
+    "Duplicate KOI names": 0,
+    "Transit depth = 0 ppm (impossible for a real dip)": 1,
+    "Planet radius > 30 Earth radii (flag, not an error)": 1644,
+    "Impact parameter > 1 (grazing; valid but unusual)": 1308
+  },
+  "test_metrics_logreg": {
+    "train_accuracy": 0.811,
+    "train_f1": 0.742,
+    "accuracy": 0.802,
+    "precision": 0.73,
+    "recall": 0.733,
+    "f1": 0.731,
+    "roc_auc": 0.876
+  },
+  "baseline_accuracy": 0.632,
+  "top5_features": [
+    "log_prad",
+    "log_duration",
+    "log_model_snr",
+    "log_depth",
+    "log_period"
+  ],
+  "ablation": {
+    "Physical features only": {
+      "accuracy": 0.92,
+      "f1": 0.892,
+      "roc_auc": 0.972
+    },
+    "Vetting flags only": {
+      "accuracy": 0.988,
+      "f1": 0.983,
+      "roc_auc": 0.991
+    },
+    "Physical + vetting flags": {
+      "accuracy": 0.997,
+      "f1": 0.996,
+      "roc_auc": 1.0
+    }
+  },
+  "candidate_tiers": {
+    "<0.10 (likely false positive)": 1056,
+    "0.10-0.50": 364,
+    "0.50-0.90": 277,
+    ">=0.90 (strong planet)": 280
+  },
+  "spearman_vs_koi_score": 0.306,
+  "temperate_small_candidates": 88,
+  "temperate_small_p50": 2
+}

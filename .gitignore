@@ -1,0 +1,6 @@
+# Saved demo model (rebuilt automatically by demo/vet_signal.py)
+models/
+
+# Python and Jupyter clutter
+__pycache__/
+.ipynb_checkpoints/

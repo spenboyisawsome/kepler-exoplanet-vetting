@@ -1,0 +1,4 @@
+feature set,accuracy,f1,roc_auc
+Physical features only,0.92,0.892,0.972
+Vetting flags only,0.988,0.983,0.991
+Physical + vetting flags,0.997,0.996,1.0

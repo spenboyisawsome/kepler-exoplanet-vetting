@@ -1,0 +1,7 @@
+,Training F1,Validation (5-fold group CV) F1,Final test F1,Strengths and weaknesses
+Baseline (majority),0.0,0.0,0.0,Always says 'false positive'; the score to beat
+Logistic Regression,0.742,0.74,0.731,Simple and explainable (coefficients); misses non-linear patterns
+K-Nearest Neighbors,0.885,0.867,0.86,No training step; sensitive to scaling; slow on large data
+Decision Tree,0.913,0.861,0.846,Easy to read as rules; one tree overfits easily
+Random Forest,0.99,0.895,0.88,Strong and stable; harder to explain than one tree
+Gradient Boosting,1.0,0.908,0.892,Best CV score; least transparent of the course-style models
