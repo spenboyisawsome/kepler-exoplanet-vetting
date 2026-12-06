@@ -2,7 +2,7 @@
 
 **Author:** Spencer J. · AI in Data Science Bootcamp, Fall 2026
 **Figshare DOI:** https://doi.org/10.6084/m9.figshare.35233666
-**Published files match GitHub commit:** [add commit hash]
+**Published files match GitHub commit:** dd6137f
 
 ## Research question
 
