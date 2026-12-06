@@ -1,7 +1,7 @@
 # Real Planet or Cosmic Impostor? Using Machine Learning to Vet Kepler Exoplanet Candidates
 
 **Author:** Spencer J. · AI in Data Science Bootcamp, Fall 2026
-**Figshare DOI:** [add after publishing]
+**Figshare DOI:** https://doi.org/10.6084/m9.figshare.35233666
 **Published files match GitHub commit:** [add commit hash]
 
 ## Research question

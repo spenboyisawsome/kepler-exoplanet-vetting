@@ -2,7 +2,7 @@
 
 **Author:** Spencer J.
 AI in Data Science Bootcamp, Fall 2026
-**DOI:** [add after Figshare publication]
+**DOI:** https://doi.org/10.6084/m9.figshare.35233666
 
 ## Abstract
 
@@ -199,7 +199,7 @@ I used Claude, an AI assistant, to write the code and draft the paper and slides
 
 ## Data and Code Availability
 
-The data is publicly available from the NASA Exoplanet Archive. The exact download query and a saved copy of the December 5, 2026 snapshot are in the project repository: https://github.com/spenboyisawsome/kepler-exoplanet-vetting. The notebook `notebooks/Kepler_Planet_Vetting.ipynb` reproduces every figure and table in this paper. The paper and reproducibility files are published on Figshare: [add DOI].
+The data is publicly available from the NASA Exoplanet Archive. The exact download query and a saved copy of the December 5, 2026 snapshot are in the project repository: https://github.com/spenboyisawsome/kepler-exoplanet-vetting. The notebook `notebooks/Kepler_Planet_Vetting.ipynb` reproduces every figure and table in this paper. The paper and reproducibility files are published on Figshare: https://doi.org/10.6084/m9.figshare.35233666.
 
 ## References
 

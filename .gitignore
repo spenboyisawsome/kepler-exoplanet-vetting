@@ -4,3 +4,6 @@ models/
 # Python and Jupyter clutter
 __pycache__/
 .ipynb_checkpoints/
+
+# Copies of the files uploaded to Figshare
+figshare_upload/
