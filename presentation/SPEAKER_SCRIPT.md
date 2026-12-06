@@ -10,7 +10,7 @@
 - [ ] Open a terminal in the project folder and run `python demo/vet_signal.py --tour` once. The first run trains and saves the model, so it's slower. After that it starts fast.
 - [ ] Leave that terminal open, with the font made bigger so the room can read it.
 - [ ] Have slide 13 (the demo slide) ready as a backup in case the live demo fails.
-- [ ] Fill in the Figshare DOI and GitHub link on the last slide once you have them.
+- [ ] Fill in the Figshare DOI on the last slide once you have it. (The GitHub link is already there.)
 - [ ] Practice once with a timer. If you're over 10 minutes, see "If you're short on time" at the bottom.
 
 ---

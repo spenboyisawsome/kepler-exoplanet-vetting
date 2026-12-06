@@ -199,7 +199,7 @@ I used Claude, an AI assistant, to write the code and draft the paper and slides
 
 ## Data and Code Availability
 
-The data is publicly available from the NASA Exoplanet Archive. The exact download query and a saved copy of the December 5, 2026 snapshot are in the project repository: [add GitHub repository link and commit]. The notebook `notebooks/Kepler_Planet_Vetting.ipynb` reproduces every figure and table in this paper. The paper and reproducibility files are published on Figshare: [add DOI].
+The data is publicly available from the NASA Exoplanet Archive. The exact download query and a saved copy of the December 5, 2026 snapshot are in the project repository: https://github.com/spenboyisawsome/kepler-exoplanet-vetting. The notebook `notebooks/Kepler_Planet_Vetting.ipynb` reproduces every figure and table in this paper. The paper and reproducibility files are published on Figshare: [add DOI].
 
 ## References
 
